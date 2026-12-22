@@ -1,0 +1,128 @@
+[
+  {
+    "event_id": "E01",
+    "user_alias": "A1",
+    "type": "direct",
+    "text": "ЦІНА!",
+    "post_id": "",
+    "minute": 0,
+    "expected": "price"
+  },
+  {
+    "event_id": "E01",
+    "user_alias": "A1",
+    "type": "direct",
+    "text": "ЦІНА!",
+    "post_id": "",
+    "minute": 1,
+    "expected": "duplicate"
+  },
+  {
+    "event_id": "E02",
+    "user_alias": "B1",
+    "type": "comment",
+    "text": "ціна",
+    "post_id": "P1",
+    "minute": 2,
+    "expected": "private_reply"
+  },
+  {
+    "event_id": "E03",
+    "user_alias": "B1",
+    "type": "comment",
+    "text": "прайс",
+    "post_id": "P1",
+    "minute": 3,
+    "expected": "duplicate_comment"
+  },
+  {
+    "event_id": "E04",
+    "user_alias": "B1",
+    "type": "auto",
+    "text": "",
+    "post_id": "",
+    "minute": 4,
+    "expected": "blocked_window"
+  },
+  {
+    "event_id": "E05",
+    "user_alias": "B1",
+    "type": "url_click",
+    "text": "",
+    "post_id": "P1",
+    "minute": 5,
+    "expected": "no_opt_in"
+  },
+  {
+    "event_id": "E06",
+    "user_alias": "B1",
+    "type": "quick_reply",
+    "text": "",
+    "post_id": "P1",
+    "minute": 6,
+    "expected": "price"
+  },
+  {
+    "event_id": "E07",
+    "user_alias": "A2",
+    "type": "direct",
+    "text": "Є вільні вікна?",
+    "post_id": "",
+    "minute": 7,
+    "expected": "handoff"
+  },
+  {
+    "event_id": "E08",
+    "user_alias": "C1",
+    "type": "comment",
+    "text": "Гарно!",
+    "post_id": "P1",
+    "minute": 8,
+    "expected": "ignored"
+  },
+  {
+    "event_id": "E09",
+    "user_alias": "A2",
+    "type": "direct",
+    "text": "оцінка",
+    "post_id": "",
+    "minute": 9,
+    "expected": "handoff"
+  },
+  {
+    "event_id": "E10",
+    "user_alias": "B1",
+    "type": "auto",
+    "text": "",
+    "post_id": "",
+    "minute": 1447,
+    "expected": "blocked_window"
+  },
+  {
+    "event_id": "E11",
+    "user_alias": "A3",
+    "type": "direct",
+    "text": "цина",
+    "post_id": "",
+    "minute": 1450,
+    "expected": "price"
+  },
+  {
+    "event_id": "E12",
+    "user_alias": "A3",
+    "type": "direct",
+    "text": "прайс?",
+    "post_id": "",
+    "minute": 1451,
+    "expected": "price"
+  },
+  {
+    "event_id": "E13",
+    "user_alias": "B1",
+    "type": "comment",
+    "text": "скільки",
+    "post_id": "P2",
+    "minute": 1452,
+    "expected": "private_reply"
+  }
+]
